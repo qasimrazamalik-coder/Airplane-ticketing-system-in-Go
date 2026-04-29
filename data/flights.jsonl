@@ -1,0 +1,4 @@
+{"id":"PK-301","origin":"LHE","destination":"DXB","date":"2026-05-01","class":"economy","totalSeats":120,"bookedSeats":15,"baseFare":220}
+{"id":"PK-777","origin":"KHI","destination":"JFK","date":"2026-05-03","class":"business","totalSeats":40,"bookedSeats":8,"baseFare":850}
+{"id":"PK-909","origin":"ISB","destination":"LHR","date":"2026-05-05","class":"first","totalSeats":12,"bookedSeats":2,"baseFare":1450}
+
